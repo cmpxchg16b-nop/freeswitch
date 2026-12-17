@@ -1,0 +1,9 @@
+# VCS metadata is not needed for compiling or packaging the copied source tree.
+.git
+.gitmodules
+
+# Keep local research/build products and container recipes out of the context.
+.agent-tmp-deps/
+.dockerignore
+Dockerfile
+**/Dockerfile
